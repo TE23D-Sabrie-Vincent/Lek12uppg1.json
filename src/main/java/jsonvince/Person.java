@@ -10,7 +10,7 @@ import com.google.gson.reflect.TypeToken;
 
 public class Person {
     
-    String namn;
+    private String namn;
 
     @Override
     public boolean equals(Object o) {
